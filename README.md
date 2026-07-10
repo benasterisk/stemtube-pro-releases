@@ -16,5 +16,3 @@ On first launch, the Tauri shell detects your hardware and fetches the matching 
 | CPU only | stemtube-backend-standard-cpu.zip | ~524 MB |
 
 Each archive contains the full Python engine (source + virtual environment) with FFmpeg bundled. The shell self-repairs the Python runtime on machines where the shipped venv is not relocatable.
-
-*Historical note: release v1.0.0 below is the legacy Pro edition payload.*
